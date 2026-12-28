@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14213d"/>
+      <stop offset="100%" stop-color="#2c3e6b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#f2a900"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="20" fill="url(#bg)"/>
+  <circle cx="530" cy="110" r="120" fill="#f2a900" opacity="0.12"/>
+  <rect x="28" y="28" width="584" height="304" rx="14" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.65"/>
+  <!-- Ribbon Medal -->
+  <g transform="translate(320,122)">
+    <polygon points="-24,20 -38,68 -10,56 0,72 10,56 38,68 24,20" fill="#1d4e89"/>
+    <circle cx="0" cy="-6" r="38" fill="url(#gold)"/>
+    <circle cx="0" cy="-6" r="28" fill="#14213d" opacity="0.18"/>
+    <polygon points="0,-24 6,-10 21,-9 10,1 13,16 0,8 -13,16 -10,1 -21,-9 -6,-10" fill="#14213d"/>
+  </g>
+  <text x="320" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#ffffff">Baccalauréat Économie &amp; Gestion</text>
+  <text x="320" y="256" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#ffd166" letter-spacing="1.2">LYCÉE MONJI SLIM — SFAX</text>
+  <rect x="256" y="276" width="128" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+  <text x="320" y="297" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">Session 2023</text>
+</svg>

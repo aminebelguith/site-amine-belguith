@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1b34"/><stop offset="100%" stop-color="#1d4e89"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" rx="16" fill="url(#g)"/>
+  <g transform="translate(300,122)">
+    <rect x="-86" y="-48" width="172" height="100" rx="10" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+    <circle cx="-64" cy="-30" r="5" fill="#f87171"/>
+    <circle cx="-48" cy="-30" r="5" fill="#fbbf24"/>
+    <circle cx="-32" cy="-30" r="5" fill="#34d399"/>
+    <rect x="-66" y="-8" width="52" height="8" rx="4" fill="#38bdf8"/>
+    <rect x="-66" y="10" width="84" height="8" rx="4" fill="#ffd166"/>
+    <rect x="-66" y="28" width="44" height="8" rx="4" fill="#93c5fd"/>
+    <rect x="28" y="-10" width="40" height="46" rx="6" fill="#2563eb" opacity="0.5"/>
+    <polyline points="34,26 44,12 52,18 64,-2" fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="300" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">Technologie &amp; Data</text>
+  <text x="300" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#bfdbfe">Veille tech, dashboards et développement</text>
+</svg>

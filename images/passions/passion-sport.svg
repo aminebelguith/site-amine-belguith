@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/><stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" rx="16" fill="url(#g)"/>
+  <g transform="translate(300,122)">
+    <circle cx="0" cy="0" r="52" fill="#ffffff" opacity="0.14"/>
+    <path d="M-38,14 L-12,-22 L6,4 L24,-28 L42,14" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-12" cy="-22" r="6" fill="#fde68a"/>
+    <circle cx="24" cy="-28" r="6" fill="#fde68a"/>
+    <line x1="-54" y1="30" x2="54" y2="30" stroke="#99f6e4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="300" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">Sport &amp; Persévérance</text>
+  <text x="300" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#ccfbf1">Énergie, discipline et esprit d'équipe</text>
+</svg>

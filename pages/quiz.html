@@ -1,0 +1,166 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quiz interactif multi-thèmes (Développement Web, Business Intelligence & SQL, Mixte 15 questions) avec statistiques par catégorie, historique et corrigé détaillé.">
+  <meta name="theme-color" content="#f6f8fc">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%230891b2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='25' r='10' fill='%23fff'/%3E%3Cpath d='M16 50c3-10 29-10 32 0' fill='%23fff'/%3E%3C/svg%3E">
+  <title>Quiz interactif | Amine Belguith</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<header>
+  <a class="logo" href="../index.html">
+    <img class="logo-photo" src="../images/profile/amine-photo.jpg" width="38" height="38" alt="Photo d'Amine Belguith">
+    <span>Amine Belguith</span>
+  </a>
+  <div class="header-actions">
+    <button type="button" id="theme" aria-pressed="false" aria-label="Activer le mode sombre">Sombre</button>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu de navigation">Menu</button>
+  </div>
+  <nav id="main-nav" aria-label="Menu principal">
+    <ul>
+      <li><a href="../index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours</a></li>
+      <li><a href="competences.html">Compétences</a></li>
+      <li><a href="experiences.html">Expériences</a></li>
+      <li><a href="evenements.html">Événements</a></li>
+      <li><a href="projets.html">Matières et projets</a></li>
+      <li><a href="passions.html">Passions</a></li>
+      <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+      <li><a href="temoignage.html">Témoignage IIT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="page-header">
+    <span class="eyebrow">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Auto-évaluation interactive • 12 à 15 questions</span>
+    </span>
+    <h1>Quiz <span class="gradient-text">interactif</span></h1>
+    <p class="lead">Choisissez votre thématique, répondez aux questions, puis validez pour obtenir votre score, vos statistiques par catégorie et le corrigé expliqué.</p>
+  </div>
+
+  <section class="quiz-content" aria-labelledby="quiz-contenu-titre">
+    <h2 id="quiz-contenu-titre" class="section-title">Contenu du quiz</h2>
+    <p class="quiz-content-intro">Trois thèmes au choix, 12 à 15 questions chacun. Répondez à toutes les questions, puis validez : votre score, vos statistiques par catégorie et le corrigé expliqué s'affichent automatiquement.</p>
+    <div class="grid">
+      <article class="reveal">
+        <div class="card-icon cyan" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <h3>Développement Web</h3>
+        <p class="meta">12 questions</p>
+        <ul class="tags">
+          <li class="tag tag-gold">HTML · 5</li>
+          <li class="tag tag-gold">CSS · 4</li>
+          <li class="tag tag-gold">JavaScript · 3</li>
+        </ul>
+      </article>
+
+      <article class="reveal">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        </div>
+        <h3>BI &amp; SQL</h3>
+        <p class="meta">12 questions</p>
+        <ul class="tags">
+          <li class="tag tag-gold">SQL · 5</li>
+          <li class="tag tag-gold">Business Intelligence · 3</li>
+          <li class="tag tag-gold">Power BI · 2</li>
+          <li class="tag tag-gold">Analyse de données · 2</li>
+        </ul>
+      </article>
+
+      <article class="reveal">
+        <div class="card-icon emerald" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.6 6.8L12 16.9 5.8 20.3l1.6-6.8L2.2 8.9l6.9-.6z"/></svg>
+        </div>
+        <h3>Défi Mixte</h3>
+        <p class="meta">15 questions</p>
+        <ul class="tags">
+          <li class="tag tag-gold">Tirage aléatoire des 2 thèmes</li>
+          <li class="tag">24 questions au total</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <div class="quiz-setup" aria-label="Paramètres du quiz">
+    <div class="quiz-theme-group" role="group" aria-label="Choisir une thématique">
+      <button type="button" class="quiz-theme-btn actif" data-theme="web" aria-pressed="true">Développement Web (12)</button>
+      <button type="button" class="quiz-theme-btn" data-theme="bi" aria-pressed="false">BI &amp; SQL (12)</button>
+      <button type="button" class="quiz-theme-btn" data-theme="mix" aria-pressed="false">Défi Mixte (15)</button>
+    </div>
+  </div>
+
+  <div class="quiz-hud" aria-label="Progression du quiz">
+    <span class="quiz-meta-pill" id="progression">0 / 12 réponses</span>
+    <div class="quiz-bar-wrap" aria-hidden="true">
+      <div class="quiz-bar-fill" id="quiz-bar-fill"></div>
+    </div>
+    <span class="quiz-meta-pill" id="quiz-timer" aria-label="Temps écoulé">00:00</span>
+    <span class="quiz-meta-pill" id="quiz-best">Record : —</span>
+  </div>
+
+  <form id="quiz" novalidate>
+    <div id="questions"></div>
+
+    <p id="quiz-error" class="field-error" role="alert" style="margin-top:0.85rem;"></p>
+
+    <div class="quiz-actions">
+      <button type="submit" id="quiz-submit" class="btn-primary">Valider mes réponses</button>
+      <button type="reset" class="btn-outline">Recommencer (mélanger)</button>
+    </div>
+  </form>
+
+  <section id="resultat" aria-live="polite"></section>
+
+  <section id="quiz-history-section" class="quiz-history is-hidden" aria-labelledby="history-title">
+    <div class="quiz-history-head">
+      <h2 id="history-title" style="margin:0;font-size:1.1rem;">Historique récent (5 dernières tentatives)</h2>
+      <button type="button" id="clear-history" class="topic-chip">Effacer</button>
+    </div>
+    <ul id="history-list" class="history-list"></ul>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h3>Amine Belguith</h3>
+      <p style="font-size:0.9rem;">Étudiant en 1<sup>ère</sup> année Génie Informatique à l'IIT Sfax.</p>
+    </div>
+    <div>
+      <h3>Navigation rapide</h3>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="projets.html">Matières et projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Coordonnées</h3>
+      <ul>
+        <li><a href="mailto:belguithamine6@gmail.com">belguithamine6@gmail.com</a></li>
+        <li><a href="tel:+21628214341">+216 28 214 341</a></li>
+        <li style="font-size:0.88rem;color:var(--encre-legere);">Route Mahdia, Sakiet Eddair Km 6.5, Sfax</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Amine Belguith — Institut International de Technologie, Sfax.</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/quiz.js"></script>
+</body>
+</html>
